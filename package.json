@@ -18,7 +18,7 @@
   "devDependencies": {
     "@types/sortablejs": "^1.15.9",
     "typescript": "^7.0.2",
-    "vite": "^8.2.1",
-    "vitest": "^4.1.10"
+    "vite": "^8.4.4",
+    "vitest": "^4.1.12"
   }
 }
